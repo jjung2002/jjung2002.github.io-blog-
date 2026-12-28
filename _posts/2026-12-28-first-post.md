@@ -1,4 +1,4 @@
--layout: post
+--layout: post
 -title: "고용노동부 & 동국대 AI LLM 개발 Daive 1일차"
 -categories: [AI]
 -tags: [Python, MachineLearning]
