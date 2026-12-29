@@ -1,5 +1,6 @@
 # jjung2002.github.io-blog-
 블로그
+
 ai idea : 
 
 1. 연애 사업 (실패, 성공)
